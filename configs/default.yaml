@@ -1,0 +1,3 @@
+input_path: data_sample/sample.jsonl
+output_path: report.json
+sample_size: 10000
